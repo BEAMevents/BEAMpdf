@@ -10,7 +10,7 @@ Get the latest version from **[Releases](https://github.com/BEAMevents/BEAMpdf/r
 - **BEAMpdf-x.y.z-mac-arm64.dmg** (Mac, Apple Silicon).
 - **BEAMpdf-Setup-x.y.z.exe** (Windows) installs BEAMpdf. **BEAMpdf-Portable-x.y.z.exe** runs without installing.
 
-The Mac app is signed and notarized by Apple (from version 1.0.4), so it opens with a normal double-click. The Windows installer isn't code-signed yet, so SmartScreen may warn on first launch: click **More info → Run anyway**.
+The Mac app is signed and notarized by Apple (from version 1.0.4), so it opens with a normal double-click. The Windows app is signed by BEAM event engineering (from version 1.0.5). SmartScreen may still warn on first launch while the signature is new: click **More info → Run anyway**.
 
 ## Updates
 Click the version number at the top of the window. Installed copies download new versions in the background and show **Update x.y.z ready**: click it, then **Install & restart**.
